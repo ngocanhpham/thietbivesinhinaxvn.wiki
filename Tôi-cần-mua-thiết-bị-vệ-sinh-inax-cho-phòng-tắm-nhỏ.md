@@ -29,3 +29,4 @@ Thiết bị vệ sinh inax cho phòng tắm nhỏ đẹp
 + Nếu phòng tắm nhà bạn có cạnh góc bạn có thể chọn bồn tắm góc của hãng thiết bị vệ sinh inax rất tiện lợi.
 
 Chọn một thiết bị vệ sinh inax sao cho phù hợp về giá cả cũng như mẫu mã sẽ trở lên dễ dàng khi bạn đến với Seabig. Chúng tôi sẽ giúp bạn chọn được những thiết bị vệ sinh inax phù hợp nhất cho phòng tắm, phòng vệ sinh cho gia đình.
+ Xem chi tiết tại: [http://www.thietbivesinhinax.vn/vn/home/tin-tuc/toi-muon-mua-thiet-bi-ve-sinh-inax-cho-phong-tam-n_136.html](http://www.thietbivesinhinax.vn/vn/home/tin-tuc/toi-muon-mua-thiet-bi-ve-sinh-inax-cho-phong-tam-n_136.html)
