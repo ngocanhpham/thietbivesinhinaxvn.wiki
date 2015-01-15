@@ -1,6 +1,6 @@
 
 
-  Khi bạn có nhu cầu mua bàn cầu inax hay bồn cầu thiết bị phòng tắm inax bạn muốn tìm kiếm một địa chỉ uy tín để yên tâm mua hàng. Hãy đến với Seabig để có thể chọn được những sản phẩm tốt giá thành ưu đãi
+  Khi bạn có nhu cầu mua [bàn cầu inax](http://thietbivesinhinax.vn/vn/san-pham/ban-cau-inax/) hay bồn cầu thiết bị phòng tắm inax bạn muốn tìm kiếm một địa chỉ uy tín để yên tâm mua hàng. Hãy đến với Seabig để có thể chọn được những sản phẩm tốt giá thành ưu đãi
 ![](http://thietbivesinhinax.vn/uploaded/thiet%20bi%20ve%20sinh%20inax%201/chon-thiet-bi-ve-sinh-cao-cap-inax-cho-gia-dinh-4(1).jpg)
 Chọn thiết bị vệ sinh cao cấp inax cho phòng tắm gia đình
 
